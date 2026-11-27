@@ -1,6 +1,6 @@
 // Service worker för /ny/: gör appen användbar utan internet.
 // Egna filer och data: nätet först (högst 3 s), annars sparad kopia. Typsnitt från Google: sparad kopia först.
-const CACHE = 'valfard-ny-v2';
+const CACHE = 'valfard-ny-v3';
 const FONTS = 'valfard-ny-fonts-v1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', '../data.json', '../icon-192.png', '../icon-512.png'];
 
